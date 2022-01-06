@@ -14,6 +14,10 @@ Link: https://osp.rk0cc.xyz/javadoc/
 
 javadoc.io is a third party Javadoc hosting website which hosted on Maven Central. However, since it has around 30 minutes delay on release publicly on repository server, it may be outdated if new release published in a short period.
 
+| JOSEV packages |                                                          Release page                                                                |
+|:--------------:|:------------------------------------------------------------------------------------------------------------------------------------:|
+|   josev-core   |   [![javadoc](https://javadoc.io/badge2/xyz.rk0cc.josev/josev-core/javadoc.svg)](https://javadoc.io/doc/xyz.rk0cc.josev/josev-core)   |
+|   josev-pub    |   [![javadoc](https://javadoc.io/badge2/xyz.rk0cc.josev/josev-pub/javadoc.svg)](https://javadoc.io/doc/xyz.rk0cc.josev/josev-pub)    |
 
 # Offline JOSEV Javadoc
 
