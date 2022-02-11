@@ -1,1 +1,1 @@
-JOSEV has officially provides [josev-npm](https://github.com/rk0cc/josev-npm) and [josev-pub](https://github.com/rk0cc/josev-pub) artifacts which are respectively for `npm` on Node.js and `pub` on Dart (Flutter). Thanks it's expandable design, it allows to create new definition of version constraint with what JOSEV's module.
+JOSEV has officially provides[josev-pub](https://github.com/rk0cc/josev-pub) artifacts which are respectively for `pub` on Dart (Flutter). Thanks it's expandable design, it allows to create new definition of version constraint with what JOSEV's module.
